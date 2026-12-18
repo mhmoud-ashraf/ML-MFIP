@@ -1,7 +1,6 @@
 # Learning to rank arcs for maximum flow interdiction
 
-**Final project · IE 2164: Introduction to Machine Learning**  
-Mahmoud A. Elsayed · University of Pittsburgh · Fall 2024
+**Final project · IE 2164: Introduction to Machine Learning**  at the University of Pittsburgh · Fall 2024
 
 If a network can lose only a few connections, which losses would reduce its throughput the most? This project trains a decision tree and a random forest to predict the loss in throughput when a single arc is removed. It then ranks arcs by the predicted reduction in maximum flow and checks the resulting choices against a Gurobi optimization model.
 
