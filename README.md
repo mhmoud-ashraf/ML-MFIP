@@ -1,8 +1,8 @@
 # Learning to rank arcs for maximum flow interdiction
 
-**Final project · IE 2164: Introduction to Machine Learning**  at the University of Pittsburgh · Fall 2024
+**Final project · IE 2164: Introduction to Machine Learning** at the University of Pittsburgh · Fall 2024
 
-If a network can lose only a few connections, which losses would reduce its throughput the most? This project trains a decision tree and a random forest to predict the loss in throughput when a single arc is removed. It then ranks arcs by the predicted reduction in maximum flow and checks the resulting choices against a Gurobi optimization model.
+This project compares a decision tree and a random forest for predicting how individual arc removals affect throughput on synthetic directed graphs. It evaluates the resulting rankings against an exact Gurobi benchmark and independently checks the demo results with NetworkX.
 
 [Run the demo](#run-the-demo) · [Explore the notebooks](#notebook-workflow) · [Verified results](examples/verified.csv) · [Original experiment notes](Results/README.md)
 
@@ -39,7 +39,9 @@ Each row covers five test networks at two budgets. A match means the heuristic a
 | Variable, budgets 5 and 20 | Decision tree | 7 / 10 | 0.8 |
 | Variable, budgets 5 and 20 | Random forest | 5 / 10 | 1.4 |
 
-The decision tree matched the optimum more often in this small run. The sample is too small to establish a general ranking. Variable costs also change which removals are affordable, so match counts across cost settings measure different decisions.
+Across both cost settings, the decision tree matched the exact objective in **12 of 20 cases**, compared with **7 of 20** for the random forest. These are 20 network–budget–cost combinations on just five test graphs, not 20 independent graphs. The result describes this demo; it does not establish that either model generalizes better.
+
+These figures are from the corrected demo, not the [archived 2024 experiment](Results/README.md). The archived variable-cost results contain invalid negative gaps, and the full historical study has not been rerun with the corrections.
 
 ## How the model learns
 
@@ -63,8 +65,6 @@ For the larger experiment, install JupyterLab with `python -m pip install jupyte
 | 06 | [Evaluate greedy plans](06_Solve%20using%20ML%20models.ipynb) | Residual flow for each plan |
 | 07 | [Collect results](07_Obtain%20results.ipynb) | Objectives, gaps and solver timings |
 | 08 | [Analyze results](08_Analysis.ipynb) | Matches and mean gaps by network family and budget |
-
-The original [2024 results](Results/README.md) are preserved separately. **The archived variable-cost comparisons contain invalid negative gaps.** The corrected demo above is a new experiment. The full historical study has not been rerun with the corrections.
 
 ## Reference
 
