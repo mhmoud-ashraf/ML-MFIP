@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 450" font-family="Arial,sans-serif" fill="#18344a">
+<title>One removal on the first test graph</title>
+<rect width="1060" height="450" rx="14" fill="#f6f9fc"/>
+<text x="28" y="37" font-size="20" font-weight="bold">One arc removal · unit budget</text>
+<text x="706" y="36" text-anchor="end" font-size="15">Flow travels left to right</text>
+<g transform="translate(65 221) rotate(-34.32364431730421)"><path d="M15 0H150.5733464965568" stroke="#007569" stroke-width="5"/><path d="M157.5733464965568 0l-10 -5v10z" fill="#007569"/></g>
+<g transform="translate(65 221) rotate(9.782407031807287)"><path d="M15 0H122.13938969562162" stroke="#93a9bf" stroke-width="1.8"/><path d="M129.13938969562162 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(65 221) rotate(42.09618113490372)"><path d="M15 0H170.41238445912276" stroke="#93a9bf" stroke-width="1.8"/><path d="M177.41238445912276 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(210 122) rotate(-8.85795876362835)"><path d="M15 0H130.8589105569521" stroke="#ba4929" stroke-width="5"/><path d="M137.8589105569521 0l-10 -5v10z" fill="#ba4929"/></g>
+<g transform="translate(210 122) rotate(24.443954780416536)"><path d="M15 0H144.162643630324" stroke="#93a9bf" stroke-width="1.8"/><path d="M151.162643630324 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(210 246) rotate(4.455602833326316)"><path d="M15 0H129.46682491719702" stroke="#93a9bf" stroke-width="1.8"/><path d="M136.46682491719702 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(210 246) rotate(28.8964162638126)"><path d="M15 0H150.90054007876157" stroke="#93a9bf" stroke-width="1.8"/><path d="M157.90054007876157 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(210 352) rotate(14.908258012255281)"><path d="M15 0H134.3643623900902" stroke="#93a9bf" stroke-width="1.8"/><path d="M141.3643623900902 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 98) rotate(-8.74616226255521)"><path d="M15 0H132.83535725559088" stroke="#93a9bf" stroke-width="1.8"/><path d="M139.83535725559088 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 98) rotate(11.592175410291071)"><path d="M15 0H134.24823389915505" stroke="#93a9bf" stroke-width="1.8"/><path d="M141.24823389915505 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 258) rotate(-5.856013585428958)"><path d="M15 0H131.81836627130127" stroke="#93a9bf" stroke-width="1.8"/><path d="M138.81836627130127 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 258) rotate(14.381394591090604)"><path d="M15 0H136.04657711357916" stroke="#93a9bf" stroke-width="1.8"/><path d="M143.04657711357916 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 393) rotate(6.219229688791156)"><path d="M15 0H131.92354826475216" stroke="#93a9bf" stroke-width="1.8"/><path d="M138.92354826475216 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 192) rotate(-2.2025981617658053)"><path d="M15 0H131.11534197509224" stroke="#93a9bf" stroke-width="1.8"/><path d="M138.11534197509224 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(364 331) rotate(8.38703237865949)"><path d="M15 0H132.68639763784319" stroke="#93a9bf" stroke-width="1.8"/><path d="M139.68639763784319 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 74) rotate(42.397437797500196)"><path d="M15 0H193.01376103356412" stroke="#93a9bf" stroke-width="1.8"/><path d="M200.01376103356412 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 242) rotate(-7.431407971172507)"><path d="M15 0H137.36378906640482" stroke="#93a9bf" stroke-width="1.8"/><path d="M144.36378906640482 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 410) rotate(-49.573921259900864)"><path d="M15 0H223.2780699135548" stroke="#93a9bf" stroke-width="1.8"/><path d="M230.2780699135548 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 186) rotate(12.264773727892402)"><path d="M15 0H139.7604321431575" stroke="#93a9bf" stroke-width="1.8"/><path d="M146.7604321431575 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 354) rotate(-39.559667968994496)"><path d="M15 0H183.83007446246816" stroke="#93a9bf" stroke-width="1.8"/><path d="M190.83007446246816 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 130) rotate(29.475889003245747)"><path d="M15 0H159.93782739072068" stroke="#93a9bf" stroke-width="1.8"/><path d="M166.93782739072068 0l-10 -5v10z" fill="#93a9bf"/></g>
+<g transform="translate(520 298) rotate(-25.559965171823812)"><path d="M15 0H153.46568297574746" stroke="#93a9bf" stroke-width="1.8"/><path d="M160.46568297574746 0l-10 -5v10z" fill="#93a9bf"/></g>
+<circle cx="65" cy="221" r="16" fill="#18344a"/><text x="65" y="226" text-anchor="middle" font-size="15" fill="white">0</text>
+<circle cx="681" cy="221" r="16" fill="#18344a"/><text x="681" y="226" text-anchor="middle" font-size="15" fill="white">16</text>
+<circle cx="210" cy="122" r="16" fill="#18344a"/><text x="210" y="127" text-anchor="middle" font-size="15" fill="white">1</text>
+<circle cx="210" cy="246" r="16" fill="#18344a"/><text x="210" y="251" text-anchor="middle" font-size="15" fill="white">2</text>
+<circle cx="210" cy="352" r="16" fill="#18344a"/><text x="210" y="357" text-anchor="middle" font-size="15" fill="white">3</text>
+<circle cx="364" cy="98" r="16" fill="#18344a"/><text x="364" y="103" text-anchor="middle" font-size="15" fill="white">4</text>
+<circle cx="364" cy="192" r="16" fill="#18344a"/><text x="364" y="197" text-anchor="middle" font-size="15" fill="white">7</text>
+<circle cx="364" cy="258" r="16" fill="#18344a"/><text x="364" y="263" text-anchor="middle" font-size="15" fill="white">5</text>
+<circle cx="364" cy="331" r="16" fill="#18344a"/><text x="364" y="336" text-anchor="middle" font-size="15" fill="white">8</text>
+<circle cx="364" cy="393" r="16" fill="#18344a"/><text x="364" y="398" text-anchor="middle" font-size="15" fill="white">6</text>
+<circle cx="520" cy="74" r="16" fill="#18344a"/><text x="520" y="79" text-anchor="middle" font-size="15" fill="white">9</text>
+<circle cx="520" cy="130" r="16" fill="#18344a"/><text x="520" y="135" text-anchor="middle" font-size="15" fill="white">14</text>
+<circle cx="520" cy="186" r="16" fill="#18344a"/><text x="520" y="191" text-anchor="middle" font-size="15" fill="white">12</text>
+<circle cx="520" cy="242" r="16" fill="#18344a"/><text x="520" y="247" text-anchor="middle" font-size="15" fill="white">10</text>
+<circle cx="520" cy="298" r="16" fill="#18344a"/><text x="520" y="303" text-anchor="middle" font-size="15" fill="white">15</text>
+<circle cx="520" cy="354" r="16" fill="#18344a"/><text x="520" y="359" text-anchor="middle" font-size="15" fill="white">13</text>
+<circle cx="520" cy="410" r="16" fill="#18344a"/><text x="520" y="415" text-anchor="middle" font-size="15" fill="white">11</text>
+<rect x="742" y="18" rx="10" width="300" height="414" fill="#fff"/><text x="770" y="58" font-size="16" font-weight="bold">REMAINING MAX FLOW</text>
+<text x="770" y="111" font-size="18" font-weight="bold" fill="#516981">Baseline</text><text x="1014" y="111" text-anchor="end" font-size="22" font-weight="bold" fill="#516981">9</text><rect x="770" y="124" width="243" height="10" rx="5" fill="#516981"/><text x="770" y="159" font-size="16">No removal</text>
+<text x="770" y="220" font-size="18" font-weight="bold" fill="#007569">Exact &amp; decision tree</text><text x="1014" y="220" text-anchor="end" font-size="22" font-weight="bold" fill="#007569">4</text><rect x="770" y="233" width="108" height="10" rx="5" fill="#007569"/><text x="770" y="268" font-size="16">Remove 0 → 1</text>
+<text x="770" y="329" font-size="18" font-weight="bold" fill="#ba4929">Random forest</text><text x="1014" y="329" text-anchor="end" font-size="22" font-weight="bold" fill="#ba4929">5</text><rect x="770" y="342" width="135" height="10" rx="5" fill="#ba4929"/><text x="770" y="377" font-size="16">Remove 1 → 4</text>
+</svg>

@@ -1,6 +1,6 @@
 import os
 import json
-from tqdm import tqdm
+from pathlib import Path
 import networkx as nx
 import gurobipy as gp
 from gurobipy import GRB
@@ -9,13 +9,14 @@ def create_model (G: nx.DiGraph, name: str, B: int, unit_cost: bool) -> gp.Model
     # Parameters
     c = nx.get_edge_attributes(G, "c")
     b = nx.get_edge_attributes(G, "b")
-    s = str(0)
-    t = str(G.number_of_nodes() - 1)
+    s = "0" if "0" in G else 0
+    t = type(s)(G.number_of_nodes() - 1)
 
     # Initialize the model
     env = gp.Env(empty=True)
     env.setParam('OutputFlag', 0) # suppress Gurobi output
     env.setParam('TimeLimit', 60*60) # set the time limit to 60 minutes
+    env.setParam("MIPGap", 0)
     env.start()
     m = gp.Model(name, env) # model constructor
 
@@ -41,19 +42,25 @@ def create_model (G: nx.DiGraph, name: str, B: int, unit_cost: bool) -> gp.Model
 
     return m
 
-def solve_model (filename: str, path: str, B:int, unit_cost: bool) -> gp.Model:
-    # Create the model
-    m = create_model(G, filename, B, unit_cost)
-    # Optimize the model
+def optimize_and_save(m, path):
     m.optimize()
-    # Save the model
-    for format in ["mps", "sol", "lp", "json"]:
-        m.write(f"{path}/{format}/{m.ModelName}.{format}")
+    if m.Status != GRB.OPTIMAL:
+        raise RuntimeError(f"{m.ModelName}: expected an optimal solve, got status {m.Status}")
+    for ext in ("mps", "sol", "lp", "json"):
+        folder = Path(path) / ext
+        folder.mkdir(parents=True, exist_ok=True)
+        m.write(str(folder / f"{m.ModelName}.{ext}"))
     return m
+
+
+def solve_model(G, filename, path, B, unit_cost):
+    return optimize_and_save(create_model(G, filename, B, unit_cost), path)
+
 
 def load_model (filename: str, path: str, format: str="mps") -> gp.Model:
     env = gp.Env(empty=True)
     env.setParam('OutputFlag', 0) # suppress Gurobi output
+    env.setParam("MIPGap", 0)
     env.start()
     m = gp.read(os.path.join(path, format, f"{filename}.{format}"), env)
     m.optimize()
@@ -66,28 +73,3 @@ def load_sol (filename: str, path: str, format: str="sol") -> dict:
 def load_json (filename: str, path: str, format: str="json") -> dict:
     with open(os.path.join(path, format, f"{filename}.{format}"), 'r') as file:
         return json.load(file)['SolutionInfo']
-#%%
-if __name__ == "__main__":
-    # Initialize directories
-    data = "Test"
-    parent_dir = os.path.dirname(os.getcwd())
-    network_dir = os.path.join(parent_dir, "Networks", data)
-    models_dir = os.path.join(parent_dir, "Models-gp", data)
-    os.makedirs(models_dir, exist_ok=True)
-    # Load the network structure
-    name, ext = "network_1_1.gexf".split('.')
-    G = nx.read_gexf(f"{network_dir}/{name}.{ext}")
-    # Initialize parameters
-    B = 5
-    unit_cost = True
-    tag = "U" if unit_cost else ""
-    # Make directories
-    model_dir = os.path.join(models_dir, f"Model_{B}{tag}")
-    for format in ["mps", "sol", "lp", "json"]:
-        os.makedirs(f"{model_dir}/{format}", exist_ok=True)
-    # Solve the model
-    m = solve_model(name, model_dir, B, unit_cost)
-    print(f"Objective value: {m.objVal}")
-    for var in m.getVars():
-        if var.VarName.startswith("z") and var.X > 0:
-            print(f"{var.VarName}: {var.X}")
